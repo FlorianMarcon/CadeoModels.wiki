@@ -59,7 +59,7 @@ docker start cadeo-mysql cadeo-redis
 # Linus Mac
 docker run --rm -it -v $PWD:/app -p 80:80 node /bin/bash
 # Window
-docker run --rm -it -v C:\Users\Aedious\Desktop\EPITECH\EIP\CadeoAPI:/app -p 80:80 node /bin/bash
+docker run --rm -it -v C:<path to>\APICadeo:/app -p 80:80 node /bin/bash
 cd /app
 yarn install
 yarn test
