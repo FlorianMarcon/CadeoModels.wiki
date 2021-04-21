@@ -1,9 +1,9 @@
 # Card Requests
-|         |      |
-|---------|---|
-| ADMIN   |   |
-| LAMBDA  |   |
-| SELLER  |   |
+|         |              |
+|---------|--------------|
+| ADMIN   | Not allowed  |
+| LAMBDA  | Not allowed  |
+| SELLER  | Not allowed  |
 ## Get cards
 |         |      |
 |---------|---|
