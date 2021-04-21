@@ -1,4 +1,18 @@
 # User requests
+
+## Get all users
+
+```graphql
+query users($filters: UsersFilterInput) {
+  users(filters: $filters) {
+    _id
+    lastname
+    firstname
+    email
+  }
+}
+```
+
 ## Create an user
 ```graphql
 mutation createUser($createUser: UserCreateSchema!) {
