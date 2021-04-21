@@ -1,5 +1,5 @@
 # User requests
-## Create a user
+## Create an user
 ```graphql
 mutation createUser($createUser: UserCreateSchema!) {
   createUser(user: $createUser) {
