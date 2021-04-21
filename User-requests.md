@@ -1,6 +1,13 @@
 # User requests
 
 ## Get all users
+|         |              |
+|---------|--------------|
+| ADMIN   | Get the list of all users  |
+| LAMBDA  | Not allowed  |
+| SELLER  | Not allowed  |
+
+The argument **$filter** is optional but will be usefull to don't fetch all the database at each request.
 
 ```graphql
 query users($filters: UsersFilterInput) {
