@@ -42,11 +42,11 @@ query card($idCard: Float!) {
 
 ## Create a card
 
-|         |      |
-|---------|---|
-| ADMIN   |  Create a new card |
-| LAMBDA  |  Not allowed |
-| SELLER  |  Not allowed |
+|         |              |
+|---------|--------------|
+| ADMIN   |  Not allowed |
+| LAMBDA  |  Create a new card |
+| SELLER  |  Not allowed|
 
 ```graphql
 mutation createCard($paymentMethod: String!, $amount: Float!, $idBrand: Float!) {
@@ -62,8 +62,8 @@ mutation createCard($paymentMethod: String!, $amount: Float!, $idBrand: Float!) 
 
 |         |      |
 |---------|---|
-| ADMIN   |  Provide money for a card already existing |
-| LAMBDA  |  Not allowed |
+| ADMIN   |  Not allowed |
+| LAMBDA  |  Provide money for a card already existing |
 | SELLER  |  Not allowed |
 
 ```graphql
